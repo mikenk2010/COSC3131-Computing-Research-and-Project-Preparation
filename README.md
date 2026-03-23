@@ -2,6 +2,14 @@
 
 A thesis demonstration project showing how automated essay scoring systems exhibit cultural bias and how Multi-Perspective Fusion (MPF) creates fairer evaluations.
 
+<img width="1570" height="984" alt="image" src="https://github.com/user-attachments/assets/666a4578-b57e-4e49-86f1-c12538db6c10" />
+
+<img width="1081" height="491" alt="image" src="https://github.com/user-attachments/assets/37f5c793-63b4-48e4-ad0a-64693b12c051" />
+
+<img width="1590" height="919" alt="image" src="https://github.com/user-attachments/assets/c0c4b525-8729-4311-b7e7-e79af6db1ab4" />
+
+<img width="1556" height="903" alt="image" src="https://github.com/user-attachments/assets/782c57f1-c9f9-458e-8295-3ce88a7c80ac" />
+
 ## Overview
 
 This interactive demonstration addresses a critical problem in AI-powered education: **cultural bias in automated essay evaluation**. When LLM-based grading systems evaluate essays using a single cultural perspective (typically Western academic conventions), they systematically penalize essays written in other legitimate academic styles.
