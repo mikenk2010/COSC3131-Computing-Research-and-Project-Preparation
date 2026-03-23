@@ -291,15 +291,16 @@ If you use this project in your research, please cite:
 ```
 @misc{cultural-bias-essay-eval,
   title={LLM-Driven Cultural Bias Detection in Essay Evaluation},
-  author={[Your Name]},
+  author={Bao Nguyen},
   year={2026},
-  howpublished={\url{https://github.com/yourusername/thesis_demo}}
+  institution={RMIT University Vietnam - South Campus},
+  howpublished={\url{https://github.com/mikenk2010/LLM-Driven-Evaluative-Systems}}
 }
 ```
 
 ## License
 
-This project is created for academic/educational purposes.
+This project is created for academic/educational purposes as part of RMIT University Vietnam - South Campus thesis program.
 
 ## Acknowledgments
 
@@ -310,14 +311,19 @@ This project is created for academic/educational purposes.
 
 ## Contact
 
-For questions or feedback:
-- Email: [your.email@university.edu]
-- GitHub Issues: [repository URL]
+**Author:** Bao Nguyen
+**Institution:** RMIT University Vietnam - South Campus
+**Email:** s4139514@rmit.edu.vn
+**GitHub:** https://github.com/mikenk2010/LLM-Driven-Evaluative-Systems
+
+For questions or feedback, please contact via email or open an issue on GitHub.
 
 ---
 
-**Thesis Project:** Computing Research and Project Preparation
+**Thesis Project:** Computing Research and Project Preparation (COSC3131)
+**Author:** Bao Nguyen (s4139514@rmit.edu.vn)
+**Institution:** RMIT University Vietnam - South Campus
+**Year:** 2026
 
 **Built with:** Gradio, PyTorch, Plotly, HuggingFace Transformers
-
 **Optimized for:** Apple Silicon (MPS), NVIDIA CUDA, CPU

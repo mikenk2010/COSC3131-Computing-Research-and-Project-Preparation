@@ -1,6 +1,11 @@
 """
 Main Gradio application for Cultural Bias Detection in Essay Evaluation.
 
+Author: Bao Nguyen (s4139514@rmit.edu.vn)
+Institution: RMIT University Vietnam - South Campus
+Course: COSC3131 - Computing Research and Project Preparation
+Year: 2026
+
 This interactive demo shows:
 1. Tab 1: The Problem - Single perspective bias
 2. Tab 2: The Solution - Multi-perspective fusion
@@ -471,6 +476,11 @@ with gr.Blocks(css=custom_css, title="Cultural Bias in Essay Evaluation") as dem
     gr.Markdown("""
     ---
     **Thesis Project:** LLM-Driven Cultural Bias Detection in Educational Assessment
+
+    **Author:** Bao Nguyen (s4139514@rmit.edu.vn)
+    **Institution:** RMIT University Vietnam - South Campus
+    **Course:** COSC3131 - Computing Research and Project Preparation
+    **GitHub:** [mikenk2010](https://github.com/mikenk2010)
 
     Built with Gradio, PyTorch, and Plotly | Optimized for Apple Silicon
     """)
